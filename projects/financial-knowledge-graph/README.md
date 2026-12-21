@@ -1,6 +1,8 @@
 # Financial News Knowledge Graph
 
-I built a research prototype that links CFO appointments and departures to dated source evidence in Neo4j. The project compares deterministic extraction rules with a constrained local Qwen fallback and checks both routes against the same database records.
+I built a prototype to automate knowledge graph construction and updates from financial news. It uses NLP to identify companies and people, then uses extraction rules and a local LLM to propose events and relationships. The pipeline checks source evidence, entity identities, and effective dates before writing supported updates to Neo4j.
+
+The eBay example shows one part of the pipeline. The report measures how much a constrained Qwen fallback adds to rules-based CFO event extraction.
 
 ## eBay CFO transition
 
