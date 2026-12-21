@@ -20,6 +20,6 @@ The 50-model strategy improved both summary metrics over a single PINO model. PS
 
 ## ASYU 2026
 
-I led the comparison of PSO variants under four- and eight-antenna configurations and presented the study as first author. We evaluated how swarm update rules affected convergence and energy focusing in simulation.
+With the guidance and support of my advisors and co-authors, I contributed to the comparative analysis of PSO variants under four- and eight-antenna configurations and presented the study as first author. We evaluated how swarm update rules affected convergence and energy focusing in simulation.
 
 Melis Bayındır, Cemanur Aydınalp, Gülşah Yıldız, and Muhammed İsmail Pençe. *Comparative Study of Particle Swarm Optimization Variants for Optimizing Antenna Feeding Parameters in Microwave Hyperthermia Treatment*. 2026 Innovations in Intelligent Systems and Applications Conference (ASYU), IEEE, pp. 1–6. [IEEE Xplore paper and DOI](https://doi.org/10.1109/ASYU71790.2026.11772328).
