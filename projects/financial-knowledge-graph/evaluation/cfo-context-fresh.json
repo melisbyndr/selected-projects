@@ -1,0 +1,405 @@
+{
+  "split": "cfo-cross-sentence-fresh-v1",
+  "sources": [
+    {
+      "id": "cisco",
+      "url": "https://the-cfo.io/2025/05/15/cisco-announces-leadership-changes-names-patterson-as-new-cfo/",
+      "words": 407
+    },
+    {
+      "id": "southern",
+      "url": "https://www.prnewswire.com/news-releases/southern-company-announces-cfo-transition-302502960.html",
+      "words": 820
+    },
+    {
+      "id": "columbia",
+      "url": "https://www.prnewswire.com/news-releases/columbia-banking-system-announces-cfo-transition-302600214.html",
+      "words": 689
+    },
+    {
+      "id": "tetra",
+      "url": "https://www.prnewswire.com/news-releases/tetra-technologies-inc-announces-cfo-transition-with-planned-retirement-of-elijio-serrano-and-appointment-of-matt-sanderson-302594682.html",
+      "words": 571
+    },
+    {
+      "id": "ptc",
+      "url": "https://www.prnewswire.com/news-releases/ptc-announces-cfo-transition-302633586.html",
+      "words": 875
+    },
+    {
+      "id": "onestream",
+      "url": "https://www.prnewswire.com/news-releases/onestream-announces-leadership-updates-302630857.html",
+      "words": 1348
+    },
+    {
+      "id": "thames",
+      "url": "https://the-cfo.io/2025/04/03/thames-water-brings-in-steve-buck-as-cfo-facing-20bn-burden/",
+      "words": 402
+    },
+    {
+      "id": "centrus",
+      "url": "https://www.prnewswire.com/news-releases/centrus-announces-cfo-transition-302525265.html",
+      "words": 2180
+    },
+    {
+      "id": "allegiant",
+      "url": "https://www.prnewswire.com/news-releases/allegiant-announces-robert-bj-neal-as-president-302605376.html",
+      "words": 608
+    },
+    {
+      "id": "valvoline",
+      "url": "https://www.prnewswire.com/news-releases/valvoline-inc-announces-chief-financial-officer-retirement-and-transition-plan-302279976.html",
+      "words": 605
+    }
+  ],
+  "expected_events": 14,
+  "labeled_events_by_source": {
+    "cisco": [
+      {
+        "company": [
+          "Cisco Systems",
+          "Cisco"
+        ],
+        "person": [
+          "Scott Herren",
+          "Herren"
+        ],
+        "date": "2025-07-26",
+        "action": "departure",
+        "role": "cfo"
+      },
+      {
+        "company": [
+          "Cisco Systems",
+          "Cisco"
+        ],
+        "person": [
+          "Mark Patterson",
+          "Patterson"
+        ],
+        "date": "2025-07-27",
+        "action": "appointment",
+        "role": "cfo"
+      }
+    ],
+    "southern": [
+      {
+        "company": [
+          "Southern Company"
+        ],
+        "person": [
+          "Daniel S. Tucker",
+          "Daniel Tucker",
+          "Tucker"
+        ],
+        "date": "2025-07-31",
+        "action": "departure",
+        "role": "cfo"
+      },
+      {
+        "company": [
+          "Southern Company"
+        ],
+        "person": [
+          "David P. Poroch",
+          "David Poroch",
+          "Poroch"
+        ],
+        "date": "2025-07-31",
+        "action": "appointment",
+        "role": "cfo"
+      }
+    ],
+    "columbia": [
+      {
+        "company": [
+          "Columbia Banking System",
+          "Columbia"
+        ],
+        "person": [
+          "Ronald Farnsworth",
+          "Farnsworth"
+        ],
+        "date": "2025-12-31",
+        "action": "departure",
+        "role": "cfo"
+      },
+      {
+        "company": [
+          "Columbia Banking System",
+          "Columbia"
+        ],
+        "person": [
+          "Ivan Seda",
+          "Seda"
+        ],
+        "date": "2025-12-31",
+        "action": "appointment",
+        "role": "cfo"
+      }
+    ],
+    "tetra": [
+      {
+        "company": [
+          "TETRA Technologies",
+          "TETRA"
+        ],
+        "person": [
+          "Elijio Serrano",
+          "Serrano"
+        ],
+        "date": "2026-03-31",
+        "action": "departure",
+        "role": "cfo"
+      },
+      {
+        "company": [
+          "TETRA Technologies",
+          "TETRA"
+        ],
+        "person": [
+          "Matt Sanderson",
+          "Sanderson"
+        ],
+        "date": "2026-03-31",
+        "action": "appointment",
+        "role": "cfo"
+      }
+    ],
+    "ptc": [
+      {
+        "company": [
+          "PTC"
+        ],
+        "person": [
+          "Jennifer DiRico",
+          "DiRico"
+        ],
+        "date": "2026-01-01",
+        "action": "appointment",
+        "role": "cfo"
+      },
+      {
+        "company": [
+          "PTC"
+        ],
+        "person": [
+          "Kristian Talvitie",
+          "Talvitie"
+        ],
+        "date": "2025-12-31",
+        "action": "departure",
+        "role": "cfo"
+      }
+    ],
+    "onestream": [
+      {
+        "company": [
+          "OneStream"
+        ],
+        "person": [
+          "Bill Koefoed",
+          "Koefoed"
+        ],
+        "date": "2025-12-31",
+        "action": "departure",
+        "role": "cfo"
+      },
+      {
+        "company": [
+          "OneStream"
+        ],
+        "person": [
+          "John Kinzer",
+          "Kinzer"
+        ],
+        "date": "2026-01-01",
+        "action": "appointment",
+        "role": "interim_cfo"
+      }
+    ],
+    "thames": [
+      {
+        "company": [
+          "Thames Water",
+          "Thames"
+        ],
+        "person": [
+          "Steve Buck",
+          "Buck"
+        ],
+        "date": "2025-04-07",
+        "action": "appointment",
+        "role": "cfo"
+      }
+    ],
+    "centrus": [
+      {
+        "company": [
+          "Centrus Energy",
+          "Centrus",
+          "Centrus Energy Corp"
+        ],
+        "person": [
+          "Todd Tinelli",
+          "Tinelli"
+        ],
+        "date": "2025-08-11",
+        "action": "appointment",
+        "role": "cfo"
+      }
+    ],
+    "allegiant": [],
+    "valvoline": []
+  },
+  "methods": {
+    "rules_single_fragment": {
+      "before_validation": {
+        "tp": 2,
+        "fp": 2,
+        "fn": 12,
+        "precision": 0.5,
+        "recall": 0.14285714285714285,
+        "f1": 0.2222222222222222
+      },
+      "neo4j": {
+        "tp": 2,
+        "fp": 2,
+        "fn": 12,
+        "precision": 0.5,
+        "recall": 0.14285714285714285,
+        "f1": 0.2222222222222222
+      }
+    },
+    "rules": {
+      "before_validation": {
+        "tp": 2,
+        "fp": 2,
+        "fn": 12,
+        "precision": 0.5,
+        "recall": 0.14285714285714285,
+        "f1": 0.2222222222222222
+      },
+      "neo4j": {
+        "tp": 2,
+        "fp": 2,
+        "fn": 12,
+        "precision": 0.5,
+        "recall": 0.14285714285714285,
+        "f1": 0.2222222222222222
+      }
+    },
+    "rules_with_constrained_qwen": {
+      "before_validation": {
+        "tp": 5,
+        "fp": 2,
+        "fn": 9,
+        "precision": 0.7142857142857143,
+        "recall": 0.35714285714285715,
+        "f1": 0.47619047619047616
+      },
+      "neo4j": {
+        "tp": 2,
+        "fp": 2,
+        "fn": 12,
+        "precision": 0.5,
+        "recall": 0.14285714285714285,
+        "f1": 0.2222222222222222
+      },
+      "calls": 6
+    }
+  },
+  "prior_source_regression": {
+    "before_validation": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 5,
+      "precision": 1,
+      "recall": 0.4444444444444444,
+      "f1": 0.6153846153846154
+    },
+    "neo4j": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 5,
+      "precision": 1,
+      "recall": 0.4444444444444444,
+      "f1": 0.6153846153846154
+    }
+  },
+  "two_release_diagnostic": {
+    "cold_rules": {
+      "before_validation": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "precision": null,
+        "recall": 0,
+        "f1": 0
+      },
+      "neo4j": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "precision": null,
+        "recall": 0,
+        "f1": 0
+      }
+    },
+    "cold_hybrid": {
+      "before_validation": {
+        "tp": 0,
+        "fp": 4,
+        "fn": 4,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      },
+      "neo4j": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "precision": null,
+        "recall": 0,
+        "f1": 0
+      }
+    },
+    "supplied_names_single_fragment": {
+      "before_validation": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1,
+        "recall": 0.25,
+        "f1": 0.4
+      },
+      "neo4j": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1,
+        "recall": 0.25,
+        "f1": 0.4
+      }
+    },
+    "supplied_names_adjacent_fragments": {
+      "before_validation": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1,
+        "recall": 0.75,
+        "f1": 0.8571428571428571
+      },
+      "neo4j": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1,
+        "recall": 0.75,
+        "f1": 0.8571428571428571
+      }
+    }
+  },
+  "relation_prompt": "Identify dated company CFO appointments and departures, including interim CFO.\nUse entity IDs and evidence passage IDs from the input only. Each event needs one date from its evidence passage.\nAn evidence passage may contain two consecutive source sentences. Link the date only when the second sentence explicitly continues the same person's CFO change or dates the stated CFO handover.\nDo not use dates for joining the company, a board seat, an earnings call or advisory work as CFO effective dates. For an explicitly dated CFO handover, propose both sides only if the text names the incoming and outgoing executives and states both changes.\nReturn an empty array when the role, employer, person, action or effective date is unclear.\nFormer employers, advisory assignments, CEO appointments and contract extensions are not CFO changes.\nIf the appointed executive was CFO of another company, the new employer is the company doing the hiring.\nFor an active appointment, follow the hiring subject and the new CFO title. Ignore companies mentioned in an acquisition or biography.\nFor a passive appointment with a possessive such as the employer's acting CFO, use that employer. A job title such as Controller cannot be an employer.\nUse a day the change takes effect. The date a notice was published does not by itself specify the effective day.\nReturn all supported events as JSON."
+}

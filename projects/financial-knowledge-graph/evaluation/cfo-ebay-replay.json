@@ -1,0 +1,61 @@
+{
+  "split": "cfo-ebay-source-only",
+  "first_run": {
+    "applied": 2
+  },
+  "repeat_run": {
+    "unchanged": 2
+  },
+  "dated_rows": [
+    {
+      "published": "2025-04-30",
+      "effective": "2025-05-11",
+      "fields": {
+        "action": "departure",
+        "company": "company:ebay",
+        "effective_date": "2025-05-11",
+        "person": "person:steve-priest",
+        "role": "cfo",
+        "status": "announced"
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508825000058/exhibit992cfotransitionand.htm"
+    },
+    {
+      "published": "2025-04-30",
+      "effective": "2025-05-12",
+      "fields": {
+        "action": "appointment",
+        "company": "company:ebay",
+        "effective_date": "2025-05-12",
+        "person": "person:peggy-alford",
+        "role": "cfo",
+        "status": "announced"
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508825000058/ebay-20250425.htm"
+    }
+  ],
+  "active_cfo_by_day": {
+    "2025-04-29": [],
+    "2025-04-30": [
+      "person:steve-priest"
+    ],
+    "2025-05-11": [
+      "person:steve-priest"
+    ],
+    "2025-05-12": [
+      "person:peggy-alford"
+    ]
+  },
+  "neo4j_participants": [
+    {
+      "company": "company:ebay",
+      "person": "person:peggy-alford",
+      "action": "appointment"
+    },
+    {
+      "company": "company:ebay",
+      "person": "person:steve-priest",
+      "action": "departure"
+    }
+  ]
+}

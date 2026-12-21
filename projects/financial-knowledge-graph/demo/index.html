@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Financial News Knowledge Graph | Melis Bayindir</title><meta name="description" content="A source-backed eBay CFO timeline and a rules versus Qwen benchmark in Neo4j."><style>
+  :root { color-scheme: light; color: #192725; background: #f6f4ed; font: 16px/1.55 system-ui, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  main { max-width: 1120px; margin: auto; padding: clamp(1.2rem, 5vw, 4rem); }
+  a { color: #176046; text-underline-offset: .18em; }
+  a:focus-visible, button:focus-visible { outline: 3px solid #a14e25; outline-offset: 4px; }
+  header { max-width: 760px; margin-bottom: 2rem; }
+  h1, h2 { font-family: Georgia, serif; font-weight: normal; line-height: 1.08; margin: 0 0 .6rem; }
+  h1 { font-size: clamp(2.1rem, 6vw, 4.3rem); letter-spacing: -.04em; }
+  h2 { font-size: clamp(1.6rem, 4vw, 2.7rem); }
+  h3, p { margin: 0 0 .8rem; }
+  .case-picker { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: 1.2rem; }
+  button { font: inherit; color: inherit; background: #fffdf8; border: 1px solid #b7c4b5; cursor: pointer; text-align: left; }
+  .case-picker button { border-radius: 9px; padding: .55rem .8rem; }
+  button[aria-pressed="true"] { background: #163e35; color: white; border-color: #163e35; }
+  .layout { display: grid; grid-template-columns: minmax(13rem, 1fr) minmax(0, 2fr); gap: 1.1rem; }
+  ol { list-style: none; margin: 0; padding: 0; display: grid; gap: .55rem; align-content: start; }
+  ol button { width: 100%; padding: .8rem 1rem; border-radius: 9px; }
+  ol time { display: block; font-size: .85rem; font-variant-numeric: tabular-nums; }
+  article { background: #fffdf8; border: 1px solid #cbd3c6; border-radius: 13px; padding: clamp(1rem, 3vw, 2rem); }
+  dl { display: flex; flex-wrap: wrap; gap: .6rem 1.5rem; margin: .8rem 0 1.2rem; }
+  dt { font-size: .85rem; color: #4b6258; }
+  dd { margin: 0; font-weight: 600; }
+  .changes { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; margin: 1rem 0; }
+  .changes section { min-width: 0; padding: .8rem; border-radius: 8px; background: #edf3ea; }
+  .changes p { margin: 0; overflow-wrap: anywhere; }
+  .changes h3 { font-size: .9rem; margin-bottom: .25rem; }
+  footer { margin-top: 1.4rem; display: flex; flex-wrap: wrap; gap: .5rem 1.3rem; }
+  @media (max-width: 630px) { .layout, .changes { grid-template-columns: 1fr; } }
+main { max-width: 1090px; }
+header p { max-width: 65ch; }
+article h2 { font-size: clamp(1.45rem, 4vw, 2.25rem); }
+section.block { margin-top: 2rem; }
+.byline { font-size: .91rem; color: #4b6258; margin-top: 1rem; }
+.links { display: flex; flex-wrap: wrap; gap: .45rem 1.25rem; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; background: #fffdf8; border: 1px solid #cbd3c6; border-radius: 9px; padding: 1rem; font: .91rem/1.55 ui-monospace, Consolas, monospace; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: clamp(.76rem, 2.4vw, 1rem); }
+th, td { padding: .55rem .45rem; text-align: left; border-bottom: 1px solid #cbd3c6; }
+ul { padding-left: 1.2rem; } li + li { margin-top: .4rem; }
+a { overflow-wrap: anywhere; }</style></head>
+<body><main>
+<header>
+<h1>Financial News Knowledge Graph</h1>
+<p>How a company announcement becomes a dated relationship in Neo4j. Follow the eBay CFO handoff, then see how rules and a constrained local Qwen model performed on ten other full sources.</p>
+<p class="byline">Melis Bay&#305;nd&#305;r &middot; Research prototype</p>
+<nav class="links" aria-label="Project materials"><a href="#ebay">eBay timeline</a><a href="https://github.com/melisbyndr/selected-projects/blob/main/projects/financial-knowledge-graph/evaluation/cfo-context.md">Prompt and test report</a></nav>
+</header>
+<section id="ebay" aria-labelledby="case-heading">
+<h2 id="case-heading">eBay CFO handoff</h2>
+<p>Announced April 30, 2025. Steve Priest served through May 11. Peggy Alford took over on May 12.</p>
+  <div class="layout">
+    <ol id="timeline" aria-label="Timeline steps"></ol>
+    <article aria-live="polite">
+      <h2 id="event">eBay announces its CFO transition</h2>
+      <dl><div><dt>Source published</dt><dd id="published">2025-04-30</dd></div>
+          <div><dt>Event or effective date</dt><dd id="effective">2025-04-30</dd></div></dl>
+      <div class="changes">
+        <section><h3>Before</h3><p id="before">Steve Priest serves as CFO</p></section>
+        <section><h3>After</h3><p id="after">Steve Priest serves as CFO. Peggy Alford is scheduled to take over.</p></section>
+      </div>
+      <p id="detail">The active CFO link stays with Priest on the announcement day.</p>
+      <div class="links"><a href="https://www.ebayinc.com/stories/news/ebay-announces-cfo-transition-and-executive-leadership-changes/">Read eBay&#8217;s announcement</a><a id="source" href="https://www.sec.gov/Archives/edgar/data/1065088/000106508825000058/exhibit992cfotransitionand.htm">SEC filing</a></div>
+    </article>
+  </div>
+
+<footer><span>Historical replay verified in Neo4j</span><a href="https://github.com/melisbyndr/selected-projects/blob/main/projects/financial-knowledge-graph/evaluation/cfo-ebay-replay.json">Neo4j query results (JSON)</a></footer>
+</section>
+<script>const ebay = "https://www.sec.gov/Archives/edgar/data/1065088/000106508825000058/exhibit992cfotransitionand.htm";
+const steps = [
+    { event: "eBay announces its CFO transition", published: "2025-04-30", effective: "2025-04-30",
+      before: "Steve Priest serves as CFO", after: "Steve Priest serves as CFO. Peggy Alford is scheduled to take over.",
+      detail: "The announcement contains two future dates. The active CFO link stays with Priest on the announcement day.", source: ebay },
+    { event: "Steve Priest’s last day as CFO", published: "2025-04-30", effective: "2025-05-11",
+      before: "Steve Priest serves as CFO", after: "Steve Priest’s CFO term ends after May 11",
+      detail: "The source identifies May 11 as the last day in the role.", source: ebay },
+    { event: "Peggy Alford becomes CFO", published: "2025-04-30", effective: "2025-05-12",
+      before: "Steve Priest’s CFO term has ended", after: "Peggy Alford → CFO of → eBay",
+      detail: "The appointment becomes effective 12 days after publication.", source: "https://www.sec.gov/Archives/edgar/data/1065088/000106508825000058/ebay-20250425.htm" }
+  ];
+const timeline = document.getElementById("timeline");
+function showStep(index) {
+  const step = steps[index];
+  for (const key of ["event", "published", "effective", "before", "after", "detail"]) {
+    document.getElementById(key).textContent = step[key];
+  }
+  document.getElementById("source").href = step.source;
+  [...timeline.querySelectorAll("button")].forEach((button, position) => {
+    button.setAttribute("aria-pressed", String(position === index));
+  });
+}
+function buildTimeline() {
+  steps.forEach((step, index) => {
+    const li = document.createElement("li");
+    const button = document.createElement("button");
+    const time = document.createElement("time");
+    time.dateTime = step.effective;
+    time.textContent = step.effective;
+    button.type = "button";
+    button.append(time, step.event);
+    button.addEventListener("click", () => showStep(index));
+    li.append(button);
+    timeline.append(li);
+  });
+  showStep(0);
+}
+buildTimeline();
+</script>
+</main></body></html>
